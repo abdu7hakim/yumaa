@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuma - Restoran</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-logo">
+            <img src="./images/yuma-logo.png" alt="Yuma Logo">
+        </div>
+    </div>
+
+    <!-- Dark Mode Toggle -->
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Language Selector -->
+    <div class="language-selector">
+        <select id="languageSelect">
+            <option value="uz">Uz</option>
+            <option value="ru">Ру</option>
+            <option value="en">En</option>
+        </select>
+    </div>
+
+    <!-- Mobile Contact Icon -->
+    <button class="mobile-contact-icon" id="mobileContactBtn">
+        <i class="fas fa-phone"></i>
+    </button>
+
+    <!-- Desktop Sidebar Menu -->
+    <nav class="sidebar" id="sidebar">
+        <div class="logo">
+            <img class="logo-img" src="./images/yuma-logo.png" alt="Yuma Logo">
+        </div>
+        <ul class="menu-list">
+            <li class="menu-item active" data-category="hammasi">
+                <i class="fas fa-list"></i>
+                <span>Hammasi</span>
+            </li>
+            <li class="menu-item" data-category="kofe">
+                <i class="fas fa-coffee"></i>
+                <span>Kofe</span>
+            </li>
+            <li class="menu-item" data-category="chay">
+                <i class="fas fa-mug-hot"></i>
+                <span>Choy</span>
+            </li>
+            <li class="menu-item" data-category="napitki">
+                <i class="fas fa-glass-water"></i>
+                <span>Ichimliklar</span>
+            </li>
+            <li class="menu-item" data-category="deserti">
+                <i class="fas fa-cake-candles"></i>
+                <span>Desertlar</span>
+            </li>
+            <li class="menu-item" data-category="pervoe">
+                <i class="fas fa-bowl-food"></i>
+                <span>Birinchi taom</span>
+            </li>
+            <li class="menu-item" data-category="fastfood">
+                <i class="fas fa-burger"></i>
+                <span>Fast food</span>
+            </li>
+            <li class="menu-item" data-category="pizza">
+                <i class="fas fa-pizza-slice"></i>
+                <span>Pitsa</span>
+            </li>
+            <li class="menu-item" data-category="myaso">
+                <i class="fas fa-drumstick-bite"></i>
+                <span>Go'shtli taomlar</span>
+            </li>
+            <li class="menu-item" data-category="vafli">
+                <i class="fas fa-stroopwafel"></i>
+                <span>Gonkong vaflilari</span>
+            </li>
+            <li class="menu-item" data-category="suxofrukt">
+                <i class="fas fa-apple-whole"></i>
+                <span>Quruq mevalar</span>
+            </li>
+            <li class="menu-item" data-category="morojennoe">
+                <i class="fas fa-ice-cream"></i>
+                <span>Muzqaymoq</span>
+            </li>
+            <li class="menu-item" data-category="kombo">
+                <i class="fas fa-box-open"></i>
+                <span>Kombo (Set)</span>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Contact Sidebar -->
+    <div class="contact-sidebar" id="contactSidebar">
+        <button class="close-contact" id="closeContact">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="contact-sidebar-content">
+            <h2>Biz bilan bog'laning</h2>
+            <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                    <h3>Telefon</h3>
+                    <a href="tel:+998901234567">+998 90 123 45 67</a>
+                </div>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-location-dot"></i>
+                <div>
+                    <h3>Manzil</h3>
+                    <p>Toshkent sh., Amir Temur ko'chasi, 123</p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-clock"></i>
+                <div>
+                    <h3>Ish vaqti</h3>
+                    <p>Har kuni: 09:00 - 23:00</p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <h3>Email</h3>
+                    <p>info@yuma.uz</p>
+                </div>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Bottom Menu -->
+    <nav class="mobile-menu" id="mobileMenu">
+        <div class="menu-carousel">
+            <div class="menu-item active" data-category="hammasi">
+                <i class="fas fa-list"></i>
+                <span>Hammasi</span>
+            </div>
+            <div class="menu-item" data-category="kofe">
+                <i class="fas fa-coffee"></i>
+                <span>Kofe</span>
+            </div>
+            <div class="menu-item" data-category="chay">
+                <i class="fas fa-mug-hot"></i>
+                <span>Choy</span>
+            </div>
+            <div class="menu-item" data-category="napitki">
+                <i class="fas fa-glass-water"></i>
+                <span>Ichimliklar</span>
+            </div>
+            <div class="menu-item" data-category="deserti">
+                <i class="fas fa-cake-candles"></i>
+                <span>Desertlar</span>
+            </div>
+            <div class="menu-item" data-category="pervoe">
+                <i class="fas fa-bowl-food"></i>
+                <span>Birinchi taom</span>
+            </div>
+            <div class="menu-item" data-category="fastfood">
+                <i class="fas fa-burger"></i>
+                <span>Fast food</span>
+            </div>
+            <div class="menu-item" data-category="pizza">
+                <i class="fas fa-pizza-slice"></i>
+                <span>Pitsa</span>
+            </div>
+            <div class="menu-item" data-category="myaso">
+                <i class="fas fa-drumstick-bite"></i>
+                <span>Go'shtli taomlar</span>
+            </div>
+            <div class="menu-item" data-category="vafli">
+                <i class="fas fa-stroopwafel"></i>
+                <span>Gonkong vaflilari</span>
+            </div>
+            <div class="menu-item" data-category="suxofrukt">
+                <i class="fas fa-apple-whole"></i>
+                <span>Quruq mevalar</span>
+            </div>
+            <div class="menu-item" data-category="morojennoe">
+                <i class="fas fa-ice-cream"></i>
+                <span>Muzqaymoq</span>
+            </div>
+            <div class="menu-item" data-category="kombo">
+                <i class="fas fa-box-open"></i>
+                <span>Kombo</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <img src="./images/yuma-logo.png" alt="Yuma Logo" class="hero-logo-img">
+                </div>
+                <p class="hero-subtitle">Mazali taomlar va ajoyib atmosfera</p>
+            </div>
+        </section>
+
+        <!-- Menu Sections -->
+        <div class="menu-container">
+            <section class="menu-section" data-category="kofe">
+                <h2 class="section-title">Kofe</h2>
+                <div class="cards-grid">
+                    <div class="food-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400"
+                                alt="Espresso">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Espresso</h3>
+                            <p class="card-description">Klassik italyan qahvasi</p>
+                            <div class="card-prices">
+                                <span class="price">15,000 so'm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu-section" data-category="chay">
+                <h2 class="section-title">Choy</h2>
+                <div class="cards-grid">
+                    <div class="food-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=400"
+                                alt="Qora choy">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Qora choy</h3>
+                            <p class="card-description">Premium qora choy</p>
+                            <div class="card-prices">
+                                <span class="price">10,000 so'm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu-section" data-category="napitki">
+                <h2 class="section-title">Ichimliklar</h2>
+                <div class="cards-grid">
+                    <div class="food-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400" alt="Fresh">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Fresh sharbati</h3>
+                            <p class="card-description">Yangi siqilgan meva sharbati</p>
+                            <div class="card-prices">
+                                <span class="price">18,000 so'm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu-section" data-category="deserti">
+                <h2 class="section-title">Desertlar</h2>
+                <div class="cards-grid">
+                    <div class="food-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400"
+                                alt="Tiramisu">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Tiramisu</h3>
+                            <p class="card-description">Klassik italyan deserti</p>
+                            <div class="card-prices">
+                                <span class="price">35,000 so'm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu-section" data-category="pervoe">
+                <h2 class="section-title">Birinchi taom</h2>
+                <div class="cards-grid">
+                    <div class="food-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400" alt="Mastava">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Mastava</h3>
+                            <p class="card-description">Milliy birinchi taom</p>
+                            <div class="card-prices">
+                                <span class="price">25,000 so'm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu-section" data-category="fastfood">
+                <h2 class="section-title">Fast food</h2>
+                <div class="cards-grid">
+                    <div class="food-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="Burger">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Cheeseburger</h3>
+                            <p class="card-description">Klassik cheeseburger</p>
+                            <div class="card-prices">
+                                <span class="price">30,000 so'm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu-section" data-category="pizza">
+                <h2 class="section-title">Pitsa</h2>
+                <div class="cards-grid">
+                    <div class="food-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400"
+                                alt="Margherita">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Margherita</h3>
+                            <p class="card-description">Klassik italyan pitsasi</p>
+                            <div class="card-prices">
+                                <span class="price">45,000 so'm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu-section" data-category="myaso">
+                <h2 class="section-title">Go'shtli taomlar</h2>
+                <div class="cards-grid">
+                    <div class="food-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400" alt="Bifshteks">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Bifshteks</h3>
+                            <p class="card-description">Premium mol go'shti</p>
+                            <div class="card-prices">
+                                <span class="price">65,000 so'm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu-section" data-category="vafli">
+                <h2 class="section-title">Gonkong vaflilari</h2>
+                <div class="cards-grid">
+                    <div class="food-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=400"
+                                alt="Klassik vafli">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Klassik vafli</h3>
+                            <p class="card-description">Oddiy Gonkong vaflisi</p>
+                            <div class="card-prices">
+                                <span class="price">20,000 so'm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu-section" data-category="suxofrukt">
+                <h2 class="section-title">Quruq mevalar</h2>
+                <div class="cards-grid">
+                    <div class="food-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=400" alt="Aralash">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Aralash quruq mevalar</h3>
+                            <p class="card-description">Premium aralashma</p>
+                            <div class="card-prices">
+                                <span class="price">15,000 so'm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu-section" data-category="morojennoe">
+                <h2 class="section-title">Muzqaymoq</h2>
+                <div class="cards-grid">
+                    <div class="food-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400" alt="Vanil">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Vanil muzqaymoq</h3>
+                            <p class="card-description">Klassik vanil</p>
+                            <div class="card-prices">
+                                <span class="price">12,000 so'm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu-section" data-category="kombo">
+                <h2 class="section-title">Kombo (Set)</h2>
+                <div class="cards-grid">
+                    <div class="food-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1619365908288-1e5170ba36c0?w=400"
+                                alt="Oilaviy set">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Oilaviy set</h3>
+                            <p class="card-description">Pitsa, burger, ichimlik</p>
+                            <div class="card-prices">
+                                <span class="price">150,000 so'm</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="./js/app.js"></script>
+</body>
+
+</html>
